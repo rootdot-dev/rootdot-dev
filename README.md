@@ -53,6 +53,12 @@ Explore. Experiment. Contribute.
 - [Watch programming tutorials](https://www.youtube.com/@rootdodev)
 - [Join our developer community](https://discord.gg/MD6wKN2Mq7)
 
+## Contact
+
+For business enquiries, sponsorships and collaborations:
+
+[contact.rootdotdev@gmail.com](mailto:contact.rootdotdev@gmail.com)
+
 ---
 
 <div align="center">
